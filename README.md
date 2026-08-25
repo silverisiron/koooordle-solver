@@ -17,7 +17,7 @@ A Vanilla JavaScript web tool that finds possible Koooordle answers from the til
 
 ### 실행하기
 
-**[click me](https://koooo.kordle.kr/)**
+**[click me](https://silverisiron.github.io/koooordle-solver/)**
 
 ### 정답 데이터 추가하기
 
@@ -50,7 +50,7 @@ pnpm run import-words words.txt
 
 ### Run
 
-**[click me](https://koooo.kordle.kr/)**
+**[click me](https://silverisiron.github.io/koooordle-solver/)**
 
 
 ### Import answer data
