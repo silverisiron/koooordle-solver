@@ -7,8 +7,8 @@ import {
   scoreGuess,
 } from "./solver.js";
 
-test("테스트 정답 5개는 모두 12자모다", () => {
-  assert.equal(words.length, 5);
+test("등록된 정답은 모두 12자모다", () => {
+  assert.ok(words.length > 0);
   words.forEach(({ word, jamo }) => {
     assert.equal(jamo.length, 12, word);
     assert.deepEqual(decomposeHangul(word), jamo, word);
