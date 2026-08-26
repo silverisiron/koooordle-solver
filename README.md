@@ -17,7 +17,7 @@ A Vanilla JavaScript web tool that finds possible Koooordle answers from the til
 
 ### 실행하기
 
-**[click me](https://silverisiron.github.io/koooordle-solver/)**
+**[여기를 눌러 실행하세요](https://silverisiron.github.io/koooordle-solver/)**
 
 ### 정답 데이터 추가하기
 
